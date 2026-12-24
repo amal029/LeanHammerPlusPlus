@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 222" width="1120" height="222" role="img" aria-labelledby="title desc">
+  <title id="title">LeanHammer++</title>
+  <desc id="desc">Typed proof search for Lean 4. A proof graph branches into three obligations and converges on a checked result.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35">
+      <stop stop-color="#101b34"/><stop offset=".68" stop-color="#123554"/><stop offset="1" stop-color="#114557"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8bd5ea" opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="222" rx="18" fill="url(#bg)"/>
+  <rect x="610" width="510" height="222" rx="18" fill="url(#dots)"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="55" y="112" fill="#fff" font-size="75" font-weight="700" letter-spacing="-3">LeanHammer<tspan fill="#69e8d1" dx="4">++</tspan></text>
+    <text x="60" y="161" fill="#c8def3" font-size="26" letter-spacing="1.1">Typed proof search for Lean 4</text>
+  </g>
+  <g fill="none" stroke="#83bde7" stroke-linecap="round" stroke-width="3">
+    <path d="M681 111H959M681 111C749 111 722 46 792 46H850Q880 46 907 77L943 111M681 111C749 111 722 176 792 176H850Q880 176 907 145L943 111"/>
+    <path d="M943 111H1017" stroke="#69e8d1"/>
+  </g>
+  <g stroke="#93caf1" stroke-width="3" fill="#122844">
+    <circle cx="681" cy="111" r="14"/><circle cx="793" cy="46" r="11"/>
+    <circle cx="793" cy="111" r="11"/><circle cx="793" cy="176" r="11"/>
+    <circle cx="943" cy="111" r="10" stroke="#69e8d1"/>
+  </g>
+  <circle cx="1017" cy="111" r="30" fill="#69e8d1"/>
+  <path d="M1003 111l10 10 18-21" fill="none" stroke="#102d42" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

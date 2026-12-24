@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="461" viewBox="0 0 1120 461" role="img" aria-labelledby="title desc">
+  <title id="title">From a focused proposition to a checked Lean proof</title>
+  <desc id="desc">Quick tactics try to finish first. Otherwise a typed planner runs domain searches and tracks helper proofs on a graph. Optional LeanHammer can cooperate. Every complete result is checked in Lean. Step mode can leave goals for the user.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#426482"/></marker>
+    <style>
+      .edge{stroke:#426482;stroke-width:2.4;fill:none;marker-end:url(#tip)}
+      .box{fill:white;stroke:#bed0e0;stroke-width:1.6}
+      .heading{fill:#122842;font-size:22px;font-weight:700}
+      .note{fill:#405e78;font-size:17px}
+      .label{fill:#276479;font-weight:700;font-size:15px;letter-spacing:1.6px}
+    </style>
+  </defs>
+  <rect width="1120" height="461" fill="#f3f7fb" rx="18"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="30" y="66" width="186" height="94" rx="12" fill="#122842"/>
+    <text x="123" y="106" font-size="22" fill="white" font-weight="700">Focused goal</text>
+    <text x="123" y="134" font-size="17" fill="#d6e7f5">+ local context</text>
+    <rect x="264" y="66" width="194" height="94" rx="12" class="box"/>
+    <text x="361" y="106" class="heading">Quick tactics</text>
+    <text x="361" y="134" class="note">simp, rfl, omega, …</text>
+    <path class="edge" d="M216 113h45"/>
+    <path class="edge" d="M458 113H886"/>
+    <text x="672" y="97" class="note">Goal closed</text>
+    <rect x="890" y="66" width="200" height="94" rx="12" fill="#cdf3e9" stroke="#59b5a7" stroke-width="1.6"/>
+    <text x="990" y="106" class="heading">Lean kernel</text>
+    <text x="990" y="134" class="note">Check proof term</text>
+    <rect x="244" y="227" width="605" height="205" rx="15" fill="#e4effa" stroke="#aac6dd"/>
+    <path class="edge" d="M361 160V277"/>
+    <text x="378" y="199" class="note" text-anchor="start">Goal still open</text>
+    <text x="547" y="257" class="label">STAGE 9 PLANNER</text>
+    <rect x="264" y="281" width="234" height="126" rx="10" class="box"/>
+    <text x="381" y="316" class="heading">Typed search</text>
+    <text x="381" y="348" class="note">Algebra · Datatypes</text>
+    <text x="381" y="376" class="note">Logic · Witnesses</text>
+    <rect x="608" y="281" width="220" height="126" rx="10" class="box"/>
+    <text x="718" y="316" class="heading">Proof graph</text>
+    <text x="718" y="348" class="note">Track dependencies</text>
+    <text x="718" y="376" class="note">Reuse proved helpers</text>
+    <path class="edge" d="M498 329h106"/><path class="edge" d="M608 359H502"/>
+    <path class="edge" d="M718 281V191H958V164"/>
+    <text x="819" y="178" class="note">Proof found</text>
+    <rect x="890" y="281" width="200" height="126" rx="10" class="box" stroke-dasharray="6 4"/>
+    <text x="990" y="315" class="label">OPTIONAL</text>
+    <text x="990" y="348" class="heading">LeanHammer</text>
+    <text x="990" y="376" class="note">If imported</text>
+    <path class="edge" stroke-dasharray="6 4" d="M828 343H886M1018 281V164"/>
+    <path class="edge" d="M123 160V277"/>
+    <text x="123" y="221" class="note">Step mode</text>
+    <rect x="30" y="281" width="186" height="126" rx="10" class="box"/>
+    <text x="123" y="321" class="heading">Refine</text>
+    <text x="123" y="352" class="note">Inspect remaining</text>
+    <text x="123" y="376" class="note">subgoals in Lean</text>
+  </g>
+</svg>

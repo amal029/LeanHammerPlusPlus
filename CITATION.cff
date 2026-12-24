@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use LeanHammer++ in your research."
+type: software
+title: "LeanHammer++"
+authors:
+  - family-names: Malik
+    given-names: Avinash
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/amal029/LeanHammerPlusPlus"
+keywords:
+  - Lean 4
+  - automated theorem proving
+  - proof search
+  - lemma discovery

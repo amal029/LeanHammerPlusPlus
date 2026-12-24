@@ -1,0 +1,16 @@
+name = "LeanHammerPlusPlus"
+version = "0.1.0"
+description = "Typed proof search, induction and replayable proof suggestions for Lean 4"
+license = "Apache-2.0"
+defaultTargets = ["LeanHammerPlusPlus"]
+testDriver = "Tests"
+
+[[lean_lib]]
+name = "LeanHammerPlusPlus"
+
+[[lean_lib]]
+name = "Examples"
+
+[[lean_lib]]
+name = "Tests"
+globs = ["Tests"]

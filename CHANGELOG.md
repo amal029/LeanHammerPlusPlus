@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added examples of tree mirroring, tail-recursive reversal and indexed-sum fusion, with tests that inspect the lemmas used by the proofs.
+- Added [reproducible comparisons](benchmarks/README.md) with stock LeanHammer, including the measured results, helper dependencies and offline proof replay.
+
 ## [0.1.0](https://github.com/amal029/LeanHammerPlusPlus/releases/tag/v0.1.0)
 
 First standalone release of the Stage 9 planner for Lean 4.36.0.

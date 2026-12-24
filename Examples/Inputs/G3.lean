@@ -1,0 +1,1 @@
+-- The proposition uses only the Lean prelude.

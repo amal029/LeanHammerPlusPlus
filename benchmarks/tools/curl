@@ -1,0 +1,9 @@
+#!/bin/bash
+# Keep the responses even when a competing proof cancels Hammer's messages.
+set -o pipefail
+case "${!#}" in
+  http://127.0.0.1:8766/select)
+    prefix="$TRIAL_DIR/retrieval-$$"
+    tee "$prefix.input.json" | /usr/bin/curl "$@" | tee "$prefix.output.json" ;;
+  *) exec /usr/bin/curl "$@" ;;
+esac

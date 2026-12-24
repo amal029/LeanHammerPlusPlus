@@ -1,0 +1,83 @@
+[
+  {
+    "name": "G1",
+    "title": "Existential witness",
+    "module": "Inputs.G1",
+    "namespace": "Witness",
+    "goal": "(n : Nat) : ∃ m : Nat, m > n",
+    "origin": "Examples/GettingStarted.lean",
+    "sha256": "397ace3faed00b8fc0af90149999424b024b5a6726f3a5f6e3de0076fc0f8e15"
+  },
+  {
+    "name": "G2",
+    "title": "Double reversal",
+    "module": "Inputs.G2",
+    "namespace": "Chain",
+    "goal": "(xs : Spine) : rev (rev xs) = xs",
+    "origin": "Examples/LemmaDiscovery.lean",
+    "sha256": "5605f7e521a5a1b6a100cd309fb8d2af5b43c85feef47558a724cce8bff45c00"
+  },
+  {
+    "name": "G3",
+    "title": "Anonymous commutative semigroup",
+    "module": "Inputs.G3",
+    "namespace": "AlgebraExamples",
+    "goal": "{α : Type} (op : α → α → α)\n    (assoc : ∀ a b c, op (op a b) c = op a (op b c))\n    (comm : ∀ a b, op a b = op b a) (a b c d : α) :\n    op (op a b) (op c d) = op (op a c) (op b d)",
+    "origin": "Examples/Algebra.lean",
+    "sha256": "1678b54c4d35b7be4346be40935c66a3f356e0aa580ed9a37705666793d980b5"
+  },
+  {
+    "name": "G4",
+    "title": "Tree mirror involution",
+    "module": "Inputs.G4",
+    "namespace": "Branches",
+    "goal": "(t : Tree) : mirror (mirror t) = t",
+    "origin": "Examples/Induction.lean",
+    "sha256": "03d0e7a47f1eb607f5581928d22559ec3733d78e6046dd2078b2807c31e366b1"
+  },
+  {
+    "name": "G5",
+    "title": "Tail-recursive reversal",
+    "module": "Inputs.G5",
+    "namespace": "Tail",
+    "goal": "(xs : Spine) : revAcc xs .empty = rev xs",
+    "origin": "Custom Spine with a tail-recursive implementation",
+    "sha256": "accab5620ea8a9d8479c9e8c33496679898103eba8819f0e1af69e92bbc2cacb"
+  },
+  {
+    "name": "G6",
+    "title": "Parallel tree sum",
+    "module": "Inputs.G6",
+    "namespace": "Summation",
+    "goal": "(t : Tree) : sumAcc 0 t = parallelSum t",
+    "origin": "Proposed README statement using native Nat",
+    "sha256": "448e9a98a273cd80b99b7c2725f94d72595dcc91d2a1d729f60517b64e685308"
+  },
+  {
+    "name": "G7",
+    "title": "Mirrored two-three tree accumulator",
+    "module": "Inputs.G7",
+    "namespace": "TwoThree",
+    "goal": "(v : Count) (t : Tree) : accumulate (flipTree t) v = plus v (weight t)",
+    "origin": "Readable flip_acc_commute with unused phantom parameter removed",
+    "sha256": "f38fa8e1a319acfcbfa6f5a27b01b5e09d190b0cf862ece9e70fb107ea9a45e3"
+  },
+  {
+    "name": "G8",
+    "title": "Multiplication commutativity",
+    "module": "Inputs.G8",
+    "namespace": "Peano",
+    "goal": "(x y : Count) : times x y = times y x",
+    "origin": "Custom unary numbers with recursive addition and multiplication",
+    "sha256": "c98312759051bafb170ca2c5b772433e7f1ee489116a4c82da2edd837fa03fc5"
+  },
+  {
+    "name": "P313",
+    "title": "Indexed polynomial sum fusion",
+    "module": "Inputs.P313",
+    "namespace": "ScopeOpt6ec0ef6819ae3ade",
+    "goal": "(v0 : D3) : (f10 v0) = (f16 v0)",
+    "origin": "Original opt_fusion_algprog_ex3.13 definitions and goal, without the research harness import",
+    "sha256": "9c721c472c942eb73d76a2539ebb2ed5e16dd700d811fd80bcee80704f05323a"
+  }
+]

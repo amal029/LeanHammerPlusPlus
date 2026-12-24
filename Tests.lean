@@ -1,3 +1,4 @@
+import Tests.Showcase
 import Tests.Discovery
 import Tests.Baselines
 import Tests.Interface

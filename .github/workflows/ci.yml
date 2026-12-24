@@ -33,3 +33,12 @@ jobs:
           use-mathlib-cache: "false"
       - name: Build, test, audit axioms and replay proofs
         run: ./test.sh
+      - name: Reproduce two standalone proofs and check the saved terms
+        run: |
+          python3 benchmarks/run.py --arms B --goals G7 G5 --output .lake/quick
+          python3 - <<'PYTHON'
+          import csv
+          with open(".lake/quick/trials.csv") as f:
+              results = {r["goal"]: r["status"] for r in csv.DictReader(f)}
+          assert results == {"G5": "verified", "G7": "verified"}, results
+          PYTHON
